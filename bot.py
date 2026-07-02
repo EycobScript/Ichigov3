@@ -7,7 +7,7 @@ import re
 from telegram import Update, InlineKeyboardMarkup, InlineKeyboardButton, InputFile
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, CallbackContext, MessageHandler, filters
 
-TOKEN = "8759297787:AAHAdzJp3R3ooFhZx8uN1c4yznkDLCJjSls"
+TOKEN = os.getenv("BOT_TOKEN")
 os.makedirs("database", exist_ok=True)
 
 DATABASE_FILES = {
